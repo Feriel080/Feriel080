@@ -3,39 +3,25 @@
 </p>
 
 ## 🛠️ Tech Stack
-
-### 🎨 Frontend
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,dart,css,js,cpp" alt="Python, TypeScript, Dart, CSS, JavaScript, C++">
 </p>
-  
-  
-### ⚙️ Backend
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-    <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-    <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-</p>
-  
-### DevOps & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
+<br>
+
+<p align="center">
+  <b>🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Jupyter_Notebook-DA5B0B?style=for-the-badge" alt="Jupyter Notebook">
+  <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge" alt="TypeScript">
+  <img src="https://img.shields.io/badge/R-198CE7?style=for-the-badge" alt="R">
+  <img src="https://img.shields.io/badge/Dart-00B4AB?style=for-the-badge" alt="Dart">
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-F1E05A?style=for-the-badge" alt="JavaScript">
+  <img src="https://img.shields.io/badge/C%2B%2B-F34B7D?style=for-the-badge" alt="C++">
 </p>
 
 ## 📊 GitHub Stats
