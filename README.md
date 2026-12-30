@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="./header.svg" alt="n_xela banner" width="100%">
+</p>
 
 ## 🛠️ Tech Stack
 
