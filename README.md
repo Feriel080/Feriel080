@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="didadidado banner" width="100%">
+  <img src="./banner.svg" alt="n_xela banner" width="100%">
 </p>
 
 ## 🛠️ Tech Stack
