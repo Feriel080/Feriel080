@@ -24,6 +24,10 @@
   <img src="https://img.shields.io/badge/C%2B%2B-F34B7D?style=for-the-badge" alt="C++">
 </p>
 
+<p align="center">
+  <img src="./divider.svg" alt="" width="100%">
+</p>
+
 ## 📊 GitHub Stats
 
 <p align="center">
