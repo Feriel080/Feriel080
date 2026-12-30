@@ -24,19 +24,15 @@
   <img src="https://img.shields.io/badge/C%2B%2B-F34B7D?style=for-the-badge" alt="C++">
 </p>
 
-<p align="center">
-  <img src="./divider.svg" alt="" width="100%">
-</p>
-
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Feriel080&show_icons=true&theme=tokyonight&title_color=8957e5&icon_color=8957e5&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Feriel080&layout=compact&theme=tokyonight&title_color=8957e5&icon_color=8957e5&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img height="200" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Feriel080&show_icons=true&theme=tokyonight&title_color=8957e5&icon_color=8957e5&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="200" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Feriel080&layout=compact&theme=tokyonight&title_color=8957e5&icon_color=8957e5&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
 <!-- ## 📈 Contribution Graph 
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Feriel080&bg_color=00000000&color=8957e5&line=8957e5&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p> -->
+</p>  -->
