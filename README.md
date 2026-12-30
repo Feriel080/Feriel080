@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://github.com/Feriel080">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=8957e5&fontSize=54&height=90&width=602&text=WELCOME%20%E3%83%BE(%E2%89%A7%E2%96%BD%E2%89%A6*)o" alt="WELCOME ヾ(≧▽≦*)o" />
-  </a>
+  <img src="./banner.svg" alt="didadidado banner" width="100%">
 </p>
 
 ## 🛠️ Tech Stack
