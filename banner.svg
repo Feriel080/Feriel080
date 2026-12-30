@@ -16,8 +16,8 @@
 <path d="M96 42L124 108L103 117L139 189L120 199L146 274" fill="none" stroke="#4fd8d0" stroke-width="2" filter="url(#glow)" opacity=".35"><animate attributeName="opacity" values=".35;.35;.05;.6;.35" keyTimes="0;.7;.76;.82;1" dur="3.7s" repeatCount="indefinite"/></path>
 <path d="M828 42L800 108L821 117L785 189L804 199L778 274" fill="none" stroke="#7c5cff" stroke-width="2" filter="url(#glow)" opacity=".35"><animate attributeName="opacity" values=".35;.35;.05;.6;.35" keyTimes="0;.7;.76;.82;1" dur="4.3s" repeatCount="indefinite"/></path>
 <g text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,Menlo,monospace" font-weight="700">
-<text x="462" y="103" font-size="13" letter-spacing="4" fill="#00d9b0">• WELCOME •</text>
-<text x="462" y="174" font-size="54" letter-spacing="2" fill="url(#ink)" filter="url(#glow)">didadidado</text>
+<text x="462" y="103" font-size="13" letter-spacing="4" fill="#00d9b0">• FERIEL080 •</text>
+<text x="462" y="174" font-size="54" letter-spacing="2" fill="url(#ink)" filter="url(#glow)">n_xela</text>
 <line x1="277" y1="195" x2="647" y2="195" stroke="url(#ink)" stroke-width="2" stroke-dasharray="10 6"><animate attributeName="stroke-dashoffset" from="32" to="0" dur="1.5s" repeatCount="indefinite"/></line>
 <text x="462" y="229" font-size="14" letter-spacing="3" fill="#cfe4ff">AI and data science</text>
 </g>
