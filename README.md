@@ -2,6 +2,7 @@
   <img src="./header.svg" alt="n_xela banner" width="100%">
 </p>
 
+
 ## 🛠️ Tech Stack
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,dart,css,js,cpp" alt="Python, TypeScript, Dart, CSS, JavaScript, C++">
@@ -22,6 +23,10 @@
   <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge" alt="CSS">
   <img src="https://img.shields.io/badge/JavaScript-F1E05A?style=for-the-badge" alt="JavaScript">
   <img src="https://img.shields.io/badge/C%2B%2B-F34B7D?style=for-the-badge" alt="C++">
+</p>
+
+<p align="center">
+  <img src="./devider.svg" alt="n_xela banner" width="100%">
 </p>
 
 ## GitHub Stats
